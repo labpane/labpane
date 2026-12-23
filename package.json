@@ -20,10 +20,10 @@
     "version-packages": "changeset version && bun install --lockfile-only"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
-    "@changesets/cli": "^3.0.3",
-    "oxlint": "^1.91.0",
-    "prettier": "^3.9.10",
+    "@arethetypeswrong/cli": "^0.18.6",
+    "@changesets/cli": "^3.2.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "publint": "^0.3.25"
   }
 }
